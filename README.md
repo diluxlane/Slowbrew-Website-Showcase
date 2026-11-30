@@ -76,7 +76,7 @@ through this showcase.
 
 - Adapted from the original Mocha & Miso café management system by Jishnu (https://github.com/Jishnu09-siuu/cafe-management-system), credited. Reuse permission was given by the original author and does not replace any third-party rights.
 - Reservations are simulated and stored only in the visitor's browser. Slowbrew is a fictional concept and is not affiliated with or endorsed by the original author.
-- Presentation and management: Dilux Lane / Zyberlane.
+- Presentation and management: Zyberlane.
 
 ---
 
