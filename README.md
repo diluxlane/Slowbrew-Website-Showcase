@@ -19,7 +19,7 @@ A cinematic craft café experience, adapted and presented by Zyberlane.
 
 ## Overview
 
-Slowbrew is a cinematic craft café website: immersive storytelling, an interactive menu, a table
+Slowbrew is a cinematic craft café concept: immersive storytelling, an interactive menu, a table
 reservation experience and a demonstration hospitality dashboard. It is a portfolio demonstration,
 not an operating café.
 
@@ -76,7 +76,7 @@ through this showcase.
 
 ## Rights & Attribution
 
-- Reservations are simulated and stored only in the visitor's browser. Slowbrew is a fictional brand and is not affiliated with or endorsed by the original author.
+- Reservations are simulated and stored only in the visitor's browser. Slowbrew is a fictional concept and is not affiliated with or endorsed by the original author.
 - Presentation and management: Zyberlane.
 
 ---
